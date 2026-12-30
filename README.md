@@ -78,10 +78,10 @@ Open `index.html` in any modern browser. No install, no server, no internet need
 3. Add simple sound effects made with the Web Audio API (done — v2.0–v9.x, no audio files).
 4. More obstacles (bushes, logs) and a day / sunset theme (done — v10–v29, plus a night theme).
 5. A simple leaderboard on the device only (done — v30–v49, top 5, no server, no accounts).
-6. Optional: a Gumroad listing at the affordable end of the catalogue, once Joel approves the name and price.
+6. Subscription-only through Xgo Premium (A$20/month, official Stripe checkout) — no one-off sale.
 
 ## Status
-v101.0 local only. Not on Google Play — see `google-play-pack.md` for the submission checklist; Joel still needs to create the Google Play developer account himself and complete the listing. Not submitted anywhere, no account created.
+v101.0 in the Xgo catalogue on GitHub (ask-first, permission-only; only moelzy merges), subscription-only via Xgo Premium A$20/month. Not on Google Play — see `google-play-pack.md` for the submission checklist; Joel still needs to create the Google Play developer account himself and complete the listing. Not submitted anywhere, no account created.
 
 **Android wrapper built 13 Dec 2026:** Capacitor 7 wrapper in `android-wrapper/` (app ID `au.com.xgo.outbackdash`, versionCode 101, versionName 101.0). Release .aab built cleanly (`BUILD SUCCESSFUL`, 75 tasks) at `android-wrapper/dist/xgo-outback-dash-v101.0-release.aab` — **unsigned, needs an upload-key signature via Play App Signing before submission**. Debug .apk for phone testing at `android-wrapper/dist/xgo-outback-dash-v101.0-debug.apk` (signed with debug key, verified with `apksigner` + `aapt2`). Build guide: `android-wrapper/BUILD.md`.
 
@@ -119,3 +119,24 @@ Local upgrade to the Xgo new specifications; not published/pushed in this run. S
 - Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
 - PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
 
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Files (20 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `android-wrapper` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `CONTRIBUTING.md` · `google-play-pack.md` · `index.html` · `LICENSE` · `PLAN.md` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Outback Dash uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: In-game demo coins only — no real crypto, no real money, no real trading.
